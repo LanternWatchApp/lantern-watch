@@ -68,6 +68,7 @@ raw = base64.b64decode(Path(key_path).read_text().strip().splitlines()[-1])
 pkalg  = raw[0:2]
 keynum = raw[32:40]
 seed   = raw[40:72]    # Ed25519 seed (32 bytes, plaintext when rounds=0)
+pubkey = raw[72:104]   # Ed25519 public key (32 bytes)
 
 privkey = Ed25519PrivateKey.from_private_bytes(seed)
 data    = Path("Packages").read_bytes()
@@ -79,6 +80,13 @@ Path("Packages.sig").write_text(
     f"untrusted comment: signed by key {key_id}\n{sig_blob}\n"
 )
 print(f"Signed Packages with key {key_id}")
+pub_b64  = base64.b64encode(pkalg + keynum + pubkey).decode()
+pub_path = Path(f"{key_id}.pub")
+if not pub_path.exists():
+    pub_path.write_text(
+        f"untrusted comment: LanternWatch feed signing key\n{pub_b64}\n"
+    )
+    print(f"Published public key to {pub_path}")
 PYEOF
 
 cd "$WORKDIR"
