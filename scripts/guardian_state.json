@@ -53,6 +53,10 @@
     "RELEASE": {
       "release_time": "2026-11-25 01:14:53",
       "version": "4.9.2"
+    },
+    "TESTING": {
+      "release_time": "2026-12-18 12:12:27",
+      "version": "4.11.1"
     }
   },
   "mt6000": {
