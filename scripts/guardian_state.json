@@ -33,10 +33,6 @@
     "RELEASE": {
       "release_time": "2026-12-18 21:02:03",
       "version": "4.11.5"
-    },
-    "TESTING": {
-      "release_time": "2026-12-10 22:50:23",
-      "version": "4.11.5"
     }
   },
   "mt3600be": {
@@ -62,10 +58,6 @@
   "mt6000": {
     "RELEASE": {
       "release_time": "2026-12-18 18:44:03",
-      "version": "4.11.5"
-    },
-    "TESTING": {
-      "release_time": "2026-12-10 22:50:26",
       "version": "4.11.5"
     }
   }
