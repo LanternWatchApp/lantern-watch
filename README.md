@@ -717,20 +717,8 @@ Check your filter list total at **http://192.168.8.1:3000 → Filters → DNS Bl
 
 ---
 
-## Supporting the project
-
-Lantern Watch is free for everyone — families, churches, camps, organizations — forever. No subscriptions, no licenses, no catch.
-
-If Lantern Watch is protecting your family, consider leaving a tip to help put a router in a home that can't afford one. 100% of tips go toward putting fully-loaded routers into homes that need them and supporting continued development.
-
-[Buy me a coffee](https://buymeacoffee.com/lanternwatch) · [lanternwatch.org](https://lanternwatch.org)
-
-No pressure. The software stays free either way.
-
----
-
 ## Legal
 
 Lantern Watch is released under the [MIT License](LICENSE) — free to use, modify, and distribute. The software is provided as-is with no warranty. See [Terms of Use](docs/legal/terms.md) and [Privacy Policy](docs/legal/privacy.md) for full details.
 
-Want to contribute? See [CONTRIBUTING.md](CONTRIBUTING.md).
+Visit [lanternwatch.org](https://lanternwatch.org) or see [CONTRIBUTING.md](CONTRIBUTING.md) if you want to contribute.
